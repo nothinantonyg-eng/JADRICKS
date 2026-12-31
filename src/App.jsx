@@ -41,8 +41,8 @@ const CATEGORIAS_CONFIG = [
 ];
 
 const DATOS_PAGO = {
-  yapeNumero: '916293315',
-  yapeTitular: 'Shirley Rojas Calderón',
+  plinNumero: '916293315',
+  plinTitular: 'Shirley Rojas Calderón',
   banco: 'Interbank (Soles)',
   bancoTitular: 'Shirley Lorena Rojas Calderón',
   cuenta: '8983521266327',
@@ -92,7 +92,7 @@ export default function App() {
   const [cliente, setCliente] = useState({
     nombre: '',
     distrito: '',
-    metodoPago: 'Yape',
+    metodoPago: 'Plin',
     nota: '',
   });
 
@@ -232,7 +232,7 @@ export default function App() {
             <Truck className="w-3.5 h-3.5 text-amber-400" /> {SUBTITULO_TIENDA}
           </span>
           <span className="hidden sm:flex items-center gap-1.5">
-            <ShieldCheck className="w-3.5 h-3.5 text-amber-400" /> Pagos directos con Yape e Interbank
+            <ShieldCheck className="w-3.5 h-3.5 text-amber-400" /> Pagos directos con Plin e Interbank
           </span>
           <span className="font-medium text-white">Confirma por WhatsApp</span>
         </div>
@@ -456,7 +456,7 @@ export default function App() {
                     Todo lo que amas en un solo lugar
                   </h1>
                   <p className="text-xs sm:text-sm text-pink-50 mt-1">
-                    Arma tu carrito y paga fácil con Yape o Interbank.
+                    Arma tu carrito y paga fácil con Plin o Interbank.
                   </p>
                 </div>
                 <div className="bg-white/12 backdrop-blur-xs border border-amber-200/40 rounded-2xl px-4 py-3 text-xs shrink-0">
@@ -614,18 +614,18 @@ export default function App() {
           </h3>
           <div className="grid sm:grid-cols-2 gap-4 text-sm">
             <div className="bg-fuchsia-50/60 border border-fuchsia-200 rounded-2xl p-4">
-              <p className="font-extrabold text-fuchsia-900 mb-1">📲 Yape</p>
+              <p className="font-extrabold text-fuchsia-900 mb-1">📲 Plin</p>
               <p className="text-gray-700">
-                Titular: <strong>{DATOS_PAGO.yapeTitular}</strong>
+                Titular: <strong>{DATOS_PAGO.plinTitular}</strong>
               </p>
               <div className="flex items-center justify-between mt-2.5 bg-white px-3 py-2 rounded-xl border border-fuchsia-200">
-                <span className="font-bold text-gray-900">{DATOS_PAGO.yapeNumero}</span>
+                <span className="font-bold text-gray-900">{DATOS_PAGO.plinNumero}</span>
                 <button
-                  onClick={() => copiarTexto(DATOS_PAGO.yapeNumero, 'yape')}
+                  onClick={() => copiarTexto(DATOS_PAGO.plinNumero, 'plin')}
                   className="text-xs font-bold text-fuchsia-700 flex items-center gap-1 cursor-pointer"
                 >
-                  {copiado === 'yape' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-                  {copiado === 'yape' ? 'Copiado' : 'Copiar'}
+                  {copiado === 'plin' ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                  {copiado === 'plin' ? 'Copiado' : 'Copiar'}
                 </button>
               </div>
             </div>
@@ -774,7 +774,7 @@ export default function App() {
                       onChange={(e) => setCliente({ ...cliente, metodoPago: e.target.value })}
                       className="w-full px-3 py-2 text-sm border border-fuchsia-200 rounded-xl outline-none focus:border-fuchsia-600 bg-white"
                     >
-                      <option value="Yape">Yape (916 293 315)</option>
+                      <option value="Plin">Plin (916 293 315)</option>
                       <option value="Interbank (Soles)">Interbank (Soles)</option>
                     </select>
                     <input
